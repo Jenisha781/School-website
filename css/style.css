@@ -145,6 +145,8 @@ footer {
    background-color: rgb(194, 174, 174);
    color: white;
    text-align: center;
+   margin-top: auto;
+  
 }
 
 /* ABOUT */
@@ -207,6 +209,20 @@ h2{
   color: #1e40af;
   text-shadow: 0 0 8px rgba(255, 180, 80, 0.6);
   margin-bottom: 20px;
+}
+.page-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  height: auto;
+}
+
+.class-section{
+  background: white;
+  padding: 60px 20px;
+  text-align: center;
+  height: auto;
 }
 
 .class-container {
