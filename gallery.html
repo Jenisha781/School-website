@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>School Gallery</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="images/logo.jpg" href="images/logo.jpg" />
+</head>
+<body>
+</div>
+<header class="navbar">
+  <div class="logo2">
+    <img src="images/logo.jpg" alt="Logo">
+    <span>Echo Academy</span>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about us.html">About us</a></li>
+      <li><a href="classes.html">Classes</a></li>
+      <li><a href="teachers.html">Teachers</a></li>
+      <li><a href="notices.html">Notices</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li>
+      <li><a href="contact.html">Contact us</a></li>
+    </ul>
+  </nav>
+</header>
+<section class="gallerys-section">
+<h2>Our School Gallery</h2>
+<!-- FULL PAGE IMAGE -->
+<div class="slideshow">
+  <img id="slide" src="images/gallery1.jpg" alt="School gallery">
+  <div class="caption" id="caption">Annual Sports Day</div>
+</div>
+
+<!-- SLIDESHOW SCRIPT -->
+<script>
+  const slides = [
+    { src: "images/gallery1.jpg", text: "Annual Sports Day" },
+    { src: "images/gallery2.jpg", text: "Science Exhibition" },
+    { src: "images/gallery3.jpg", text: "Art & Craft Competition" },
+    { src: "images/gallery4.jpg", text: "Music & Dance Program" }
+  ];
+
+  let index = 0;
+  const img = document.getElementById("slide");
+  const caption = document.getElementById("caption");
+
+  setInterval(() => {
+    index = (index + 1) % slides.length;
+    img.style.opacity = 0;
+
+    setTimeout(() => {
+      img.src = slides[index].src;
+      caption.textContent = slides[index].text;
+      img.style.opacity = 1;
+    }, 600);
+  }, 3500);
+</script>
+
+</body>
+<footer>
+    <p>© 2025 Echo Academy </p>
+</footer>
+</html>
